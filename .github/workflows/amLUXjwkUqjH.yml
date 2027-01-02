@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - name: keep-alive log entry
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             await new Promise(r => setTimeout(r, Math.floor(Math.random() * 30000)));
